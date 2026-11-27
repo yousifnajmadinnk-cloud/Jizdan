@@ -1,0 +1,17 @@
+{
+  "name": "جزدان",
+  "short_name": "جزدان",
+  "description": "جزدانی ئەلیکترۆنی بۆ بودجە و خەرجی",
+  "lang": "ckb",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8c5329",
+  "theme_color": "#8c5329",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
